@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartNet AI | Power Fibra Perú</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+    body { background: #f4f8fb; color: #102033; line-height: 1.6; }
+    header { background: linear-gradient(135deg, #003b73, #00a8e8); color: white; padding: 70px 10%; text-align: center; }
+    header h1 { font-size: 42px; margin-bottom: 15px; }
+    header p { font-size: 20px; margin-bottom: 25px; }
+    .btn { display: inline-block; background: #28d17c; color: white; padding: 14px 26px; border-radius: 30px; text-decoration: none; font-weight: bold; }
+    section { padding: 55px 10%; }
+    h2 { color: #003b73; margin-bottom: 20px; font-size: 30px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; margin-top: 25px; }
+    .card { background: white; padding: 25px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+    .card h3 { color: #0077b6; margin-bottom: 10px; }
+    .benefits { background: #eaf6ff; }
+    form { background: white; padding: 25px; border-radius: 15px; max-width: 550px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+    input, textarea { width: 100%; padding: 13px; margin: 10px 0; border: 1px solid #ccc; border-radius: 8px; }
+    button { background: #003b73; color: white; border: none; padding: 14px 22px; border-radius: 8px; cursor: pointer; font-weight: bold; }
+    button:hover { background: #005fa3; }
+    .mensaje-exito {
+      display: none;
+      margin-top: 18px;
+      padding: 18px;
+      max-width: 550px;
+      background: #e8fff2;
+      border-left: 6px solid #28d17c;
+      border-radius: 12px;
+      color: #0c6b3d;
+      font-weight: bold;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    }
+    footer { background: #102033; color: white; text-align: center; padding: 25px; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>SmartNet AI</h1>
+  <p>Tu internet no debería fallar… debería anticiparse.</p>
+  <a class="btn" href="#contacto">Prueba SmartNet AI</a>
+</header>
+
+<section id="inicio">
+  <h2>Internet inteligente para PYMES</h2>
+  <p>SmartNet AI es una solución de Power Fibra Perú que utiliza inteligencia artificial para monitorear, predecir y optimizar el rendimiento del internet empresarial en tiempo real.</p>
+  <div class="cards">
+    <div class="card"><h3>Sin interrupciones</h3><p>Reduce caídas y problemas de conectividad en horarios críticos.</p></div>
+    <div class="card"><h3>Más velocidad</h3><p>Optimiza automáticamente el ancho de banda según la necesidad del negocio.</p></div>
+    <div class="card"><h3>Más productividad</h3><p>Evita pérdidas de tiempo, ventas y atención al cliente por fallas de internet.</p></div>
+  </div>
+</section>
+
+<section id="producto">
+  <h2>Descripción del Producto/Servicio</h2>
+  <p>SmartNet AI funciona mediante un sistema de monitoreo en tiempo real, análisis predictivo y optimización automática de red.</p>
+  <div class="cards">
+    <div class="card"><h3>Monitoreo en tiempo real</h3><p>Permite conocer el estado del internet y detectar anomalías de manera inmediata.</p></div>
+    <div class="card"><h3>IA predictiva</h3><p>Analiza patrones de uso para anticipar caídas o saturaciones antes de que ocurran.</p></div>
+    <div class="card"><h3>Optimización automática</h3><p>Prioriza tráfico importante como POS, videollamadas, streaming o ventas online.</p></div>
+    <div class="card"><h3>Alertas inteligentes</h3><p>Envía notificaciones preventivas por app o WhatsApp para actuar oportunamente.</p></div>
+  </div>
+</section>
+
+<section class="benefits">
+  <h2>Beneficios para las PYMES</h2>
+  <div class="cards">
+    <div class="card"><h3>+30%</h3><p>Productividad empresarial.</p></div>
+    <div class="card"><h3>-40%</h3><p>Incidencias técnicas.</p></div>
+    <div class="card"><h3>+25%</h3><p>Satisfacción del cliente.</p></div>
+    <div class="card"><h3>-20%</h3><p>Pérdida de ventas por fallas.</p></div>
+  </div>
+</section>
+
+<section id="contacto">
+  <h2>Contacto e Información Adicional</h2>
+  <p>Solicita una prueba gratuita de 7 días y empieza a tener un internet inteligente para tu negocio.</p>
+  <form onsubmit="mostrarMensaje(event)">
+    <input type="text" placeholder="Nombre completo" required />
+    <input type="text" placeholder="Nombre del negocio" required />
+    <input type="tel" placeholder="Celular / WhatsApp" required />
+    <textarea rows="4" placeholder="Cuéntanos qué problema de internet tiene tu negocio"></textarea>
+    <button type="submit">Solicitar información</button>
+  </form>
+  <div id="mensaje" class="mensaje-exito">
+    ✅ Registro exitoso. Gracias por tu interés en SmartNet AI. Nos contactaremos contigo en breve para brindarte más información.
+  </div>
+</section>
+
+<footer>
+  <p>Power Fibra Perú | SmartNet AI © 2026</p>
+</footer>
+
+<script>
+function mostrarMensaje(event) {
+  event.preventDefault();
+  document.getElementById("mensaje").style.display = "block";
+  event.target.reset();
+}
+</script>
+</body>
+</html>
